@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false # Se falla unha unidade segue coas demáis
       matrix:
-        unidad: [ "UD3.T2" ]
+        unidad: [ "UD4.T1" ]
 
     steps:
       - name: Descargar o código
